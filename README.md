@@ -1,0 +1,46 @@
+# portfolio-site
+
+> JAKE1266 项目集的 GitHub Pages 落地页 —— 一个可被搜索引擎收录、可分享的入口。
+
+过去 80+ 个仓库分散在 GitHub 上，没有统一入口，外部访问量为 0。这个站点把项目集
+变成一个可检索、可按主题筛选的单页，解决「没人看」的结构性问题。
+
+## 特性
+
+- **数据驱动**：`data.js` 由 `_portfolio/audit.json`（GitHub 实测快照）生成，数字不靠手写
+- **旗舰优先**：首屏展示 4 个推荐项目，其次是 2 个套件入口，最后是全部工具
+- **搜索 + 主题筛选**：纯前端，零依赖
+- **SEO 友好**：中文 `lang`、`description`、Open Graph、canonical
+- **无 JS 降级**：`<noscript>` 提示
+- **零第三方依赖**：无 CDN、无框架、无构建步骤
+
+## 本地预览
+
+```bash
+cd portfolio-site
+python -m http.server 8000
+# 浏览器打开 http://localhost:8000
+```
+
+## 重新生成数据
+
+```bash
+node _portfolio/audit.mjs          # 先拉取 GitHub 最新状态
+node portfolio-site/tools/build-data.mjs
+```
+
+## 部署到 GitHub Pages
+
+仓库设置 → Pages → Source 选 `main` 分支根目录即可。或者把本目录的内容复制到
+`JAKE1266.github.io` 仓库。
+
+## 测试
+
+```bash
+node --test portfolio-site/test/site.test.mjs
+node portfolio-site/test/render-check.mjs
+```
+
+## License
+
+MIT

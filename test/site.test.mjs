@@ -1,0 +1,68 @@
+/** Portfolio site tests — zero dependencies, run with node --test. */
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { test } from 'node:test';
+
+const ROOT = path.resolve(import.meta.dirname, '..');
+const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
+
+test('generated data exists and has live GitHub numbers', () => {
+  const data = read('data.js');
+  assert.match(data, /export const stats/);
+  assert.match(data, /export const flagships/);
+  assert.match(data, /export const suites/);
+  assert.match(data, /export const projects/);
+  // 86 repos from the live audit (84 tools + profile + tutorial)
+  assert.match(data, /"repos": 86/);
+});
+
+test('data has 4 flagships and 2 suites', () => {
+  const data = read('data.js');
+  const flagshipBlock = data.split('export const flagships = ')[1].split('export const suites')[0];
+  assert.equal((flagshipBlock.match(/"name":/g) || []).length, 4);
+  const suiteBlock = data.split('export const suites = ')[1].split('export const projects')[0];
+  assert.equal((suiteBlock.match(/"name":/g) || []).length, 2);
+});
+
+test('every flagship and suite links to a real repo URL', () => {
+  const data = read('data.js');
+  const urls = [...data.matchAll(/"url": "(https:\/\/github\.com\/JAKE1266\/[^"]+)"/g)].map((m) => m[1]);
+  assert.ok(urls.length >= 6);
+  assert.ok(urls.every((u) => u.startsWith('https://github.com/JAKE1266/')));
+});
+
+test('HTML has SEO meta, noscript fallback, and mount points', () => {
+  const html = read('index.html');
+  assert.match(html, /<html lang="zh-CN">/);
+  assert.match(html, /<meta name="description"/);
+  assert.match(html, /<meta property="og:title"/);
+  assert.match(html, /<link rel="canonical"/);
+  assert.match(html, /<noscript>/);
+  for (const id of ['stats', 'flagships', 'suites', 'projects', 'q', 'topic', 'empty']) {
+    assert.ok(html.includes(`id="${id}"`), `missing mount point #${id}`);
+  }
+});
+
+test('app.js has no third-party imports and implements search + filter', () => {
+  const app = read('app.js');
+  const imports = [...app.matchAll(/from ['"]([^'"]+)['"]/g)].map((m) => m[1]);
+  assert.deepEqual(imports, ['./data.js']);
+  assert.match(app, /addEventListener\('input'/);
+  assert.match(app, /addEventListener\('change'/);
+  assert.match(app, /toLowerCase\(\)/);
+});
+
+test('no external script/CDN references anywhere', () => {
+  const html = read('index.html');
+  assert.doesNotMatch(html, /<script[^>]+src="https?:/);
+  assert.doesNotMatch(html, /<link[^>]+href="https?:\/\/[^"]*\.css/);
+  assert.doesNotMatch(html, /cdn\.|unpkg|jsdelivr/i);
+});
+
+test('README explains deployment and regeneration', () => {
+  const readme = read('README.md');
+  assert.match(readme, /GitHub Pages/);
+  assert.match(readme, /build-data\.mjs/);
+  assert.match(readme, /零依赖/);
+});
