@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JAKE1266 · 零依赖开源工具集</title>
+  <meta name="description" content="80+ 个零第三方依赖的命令行工具与库，归并成 devkit（Node）与 pykit（Python）两个套件。测试驱动、中文文档、跨平台 CI。">
+  <meta name="keywords" content="开源,零依赖,CLI,Node.js,Python,devkit,pykit,conf-check,md-linkcheck,repo-audit">
+  <meta property="og:title" content="JAKE1266 · 零依赖开源工具集">
+  <meta property="og:description" content="80+ 个零依赖工具，2 个套件，测试驱动，中文文档。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jake1266.github.io/">
+  <link rel="canonical" href="https://jake1266.github.io/">
+  <style>
+    :root {
+      --bg: #0d1117; --surface: #161b22; --border: #30363d;
+      --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff;
+      --green: #3fb950; --orange: #d29922;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.6; padding: 0 20px 60px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    header { padding: 56px 0 32px; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 2.2rem; letter-spacing: -.02em; }
+    .sub { color: var(--muted); margin-top: 10px; font-size: 1.05rem; }
+    .stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 10px 16px; }
+    .stat b { color: var(--accent); font-size: 1.35rem; }
+    .stat span { color: var(--muted); font-size: .85rem; margin-left: 6px; }
+    section { margin-top: 44px; }
+    h2 { font-size: 1.35rem; margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+    .card {
+      display: block; text-decoration: none; color: inherit;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; padding: 18px; transition: border-color .15s, transform .15s;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .card h3 .arrow { color: var(--accent); }
+    .card p { color: var(--muted); font-size: .92rem; }
+    .card .meta { margin-top: 10px; font-size: .8rem; color: var(--green); }
+    .flags { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+    .flag { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 20px; }
+    .flag h3 { font-size: 1.2rem; }
+    .flag h3 a { color: var(--text); text-decoration: none; }
+    .flag h3 a:hover { color: var(--accent); }
+    .flag .tagline { color: var(--accent); margin: 4px 0 8px; font-weight: 600; }
+    .flag p { color: var(--muted); font-size: .92rem; }
+    .cmd { background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; margin-top: 12px; font-family: ui-monospace, Consolas, monospace; font-size: .82rem; color: var(--green); overflow-x: auto; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    input, select {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 9px 12px; font-size: .92rem;
+    }
+    input { flex: 1; min-width: 200px; }
+    .pill { display: inline-block; background: #21262d; color: var(--muted); border-radius: 999px; padding: 2px 10px; font-size: .75rem; margin-right: 6px; }
+    .empty { color: var(--muted); padding: 20px 0; }
+    footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: .88rem; }
+    footer a { color: var(--accent); }
+    @media (max-width: 600px) { h1 { font-size: 1.7rem; } header { padding-top: 32px; } }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>JAKE1266 的零依赖开源工具集</h1>
+    <p class="sub">小而美的命令行工具与库 —— 零第三方运行时依赖、测试驱动、中文文档、跨平台 CI。</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <noscript>
+    <p class="sub">本页的搜索与筛选需要 JavaScript；所有项目链接在启用 JS 后显示。</p>
+  </noscript>
+
+  <section>
+    <h2>先看这几个</h2>
+    <div class="flags" id="flagships"></div>
+  </section>
+
+  <section>
+    <h2>套件入口</h2>
+    <div class="grid" id="suites"></div>
+  </section>
+
+  <section>
+    <h2>全部工具</h2>
+    <div class="controls">
+      <input id="q" type="search" placeholder="搜索项目名称或描述…" aria-label="搜索项目">
+      <select id="topic" aria-label="按主题筛选"><option value="">全部主题</option></select>
+    </div>
+    <div class="grid" id="projects"></div>
+    <p class="empty" id="empty" hidden>没有匹配的项目。</p>
+  </section>
+
+  <footer>
+    <p>由 <a href="https://github.com/JAKE1266">GitHub 仓库</a> 实测数据生成 ·
+       <a href="https://github.com/JAKE1266/devkit">devkit</a> ·
+       <a href="https://github.com/JAKE1266/pykit">pykit</a></p>
+  </footer>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
