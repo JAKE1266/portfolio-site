@@ -29,6 +29,22 @@ function renderFlagships() {
     </article>`).join('');
 }
 
+// Live tools that run directly in the browser (GitHub Pages, no install needed).
+const LIVE_DEMOS = [
+  { name: 'DevBox 前端开发工具箱', desc: 'JSON 格式化、时间戳、Base64/URL 编解码、哈希、颜色换算、UUID —— 点开即用', url: 'https://jake1266.github.io/devbox/' },
+];
+
+function renderLiveDemos() {
+  const el = $('live-demos');
+  if (!el) return;
+  el.innerHTML = LIVE_DEMOS.map((d) => `
+    <a class="card" href="${esc(d.url)}" target="_blank" rel="noopener">
+      <h3>${esc(d.name)} <span class="arrow">↗</span></h3>
+      <p>${esc(d.desc)}</p>
+      <div class="meta"><span class="pill">在线运行</span>无需安装 · 浏览器本地计算</div>
+    </a>`).join('');
+}
+
 function renderSuites() {
   $('suites').innerHTML = suites.map((s) => `
     <a class="card" href="${esc(s.url)}" target="_blank" rel="noopener">
@@ -99,5 +115,6 @@ function initFilters() {
 
 renderStats();
 renderFlagships();
+renderLiveDemos();
 renderSuites();
 initFilters();

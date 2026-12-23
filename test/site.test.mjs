@@ -39,7 +39,7 @@ test('HTML has SEO meta, noscript fallback, and mount points', () => {
   assert.match(html, /<meta property="og:title"/);
   assert.match(html, /<link rel="canonical"/);
   assert.match(html, /<noscript>/);
-  for (const id of ['stats', 'flagships', 'suites', 'projects', 'q', 'topic', 'empty', 'result-count']) {
+  for (const id of ['stats', 'flagships', 'suites', 'projects', 'q', 'topic', 'empty', 'result-count', 'live-demos']) {
     assert.ok(html.includes(`id="${id}"`), `missing mount point #${id}`);
   }
 });
