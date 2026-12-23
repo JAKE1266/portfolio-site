@@ -36,10 +36,11 @@ const statItems = [
   [`${stats.tests}`, '项测试'],
   ['0', '第三方依赖'],
 ];
+// Fixed-width slots so the label starts at the same x regardless of the number.
 const statsSvg = statItems.map(([num, label], i) => {
-  const x = left + i * 200;
-  return `  <text x="${x}" y="152" font-size="46" font-weight="800" fill="#58a6ff">${esc(num)}</text>
-  <text x="${x + (num.length * 26)}" y="152" font-size="19" fill="#8b949e">${esc(label)}</text>`;
+  const x = left + i * 250;
+  return `  <text x="${x}" y="192" font-size="46" font-weight="800" fill="#58a6ff">${esc(num)}</text>
+  <text x="${x + 120}" y="192" font-size="19" fill="#8b949e">${esc(label)}</text>`;
 }).join('\n');
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="JAKE1266 零依赖开源工具集">

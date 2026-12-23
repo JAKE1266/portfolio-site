@@ -9,12 +9,12 @@
   <rect x="0" y="0" width="1200" height="6" fill="#58a6ff"/>
   <text x="64" y="92" font-size="46" font-weight="800" fill="#e6edf3">JAKE1266 · 零依赖开源工具集</text>
   <text x="64" y="128" font-size="21" fill="#8b949e">命令行工具与库 · 测试驱动 · 中文文档 · 跨平台 CI</text>
-  <text x="64" y="152" font-size="46" font-weight="800" fill="#58a6ff">86</text>
-  <text x="116" y="152" font-size="19" fill="#8b949e">个仓库</text>
-  <text x="264" y="152" font-size="46" font-weight="800" fill="#58a6ff">1066</text>
-  <text x="368" y="152" font-size="19" fill="#8b949e">项测试</text>
-  <text x="464" y="152" font-size="46" font-weight="800" fill="#58a6ff">0</text>
-  <text x="490" y="152" font-size="19" fill="#8b949e">第三方依赖</text>
+  <text x="64" y="192" font-size="46" font-weight="800" fill="#58a6ff">86</text>
+  <text x="184" y="192" font-size="19" fill="#8b949e">个仓库</text>
+  <text x="314" y="192" font-size="46" font-weight="800" fill="#58a6ff">1066</text>
+  <text x="434" y="192" font-size="19" fill="#8b949e">项测试</text>
+  <text x="564" y="192" font-size="46" font-weight="800" fill="#58a6ff">0</text>
+  <text x="684" y="192" font-size="19" fill="#8b949e">第三方依赖</text>
   <rect x="64" y="238" width="520" height="104" rx="14" fill="#161b22" stroke="#30363d"/>
   <rect x="64" y="238" width="6" height="104" rx="3" fill="#58a6ff"/>
   <text x="92" y="280" font-size="28" font-weight="700" fill="#e6edf3">conf-check</text>
