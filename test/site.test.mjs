@@ -39,7 +39,7 @@ test('HTML has SEO meta, noscript fallback, and mount points', () => {
   assert.match(html, /<meta property="og:title"/);
   assert.match(html, /<link rel="canonical"/);
   assert.match(html, /<noscript>/);
-  for (const id of ['stats', 'flagships', 'suites', 'projects', 'q', 'topic', 'empty']) {
+  for (const id of ['stats', 'flagships', 'suites', 'projects', 'q', 'topic', 'empty', 'result-count']) {
     assert.ok(html.includes(`id="${id}"`), `missing mount point #${id}`);
   }
 });
@@ -80,6 +80,8 @@ test('every innerHTML interpolation is escaped', () => {
       && !/^n$/.test(expr)
       && !/^label$/.test(expr)
       && !/^qs$/.test(expr) // history.replaceState URL, never innerHTML
+      && !/^(list|projects)\.length$/.test(expr) // result-count textContent, numeric
+      && !/^\[topic, q\]/.test(expr) // document.title assignment, never innerHTML
       && !/ternary|p\.ci ===|p\.suiteCovered/.test(expr));
   assert.deepEqual(bad, [], `unescaped interpolations: ${bad.join(' | ')}`);
   assert.match(app, /const esc = /);

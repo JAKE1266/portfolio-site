@@ -52,6 +52,7 @@ function renderProjects(list) {
       <div class="meta"><span class="pill">${esc(p.topic)}</span>${p.ci === 'success' ? 'CI 通过' : ''}${p.suiteCovered ? ' <span class="pill">已并入套件</span>' : ''}</div>
     </a>`).join('');
   $('empty').hidden = list.length > 0;
+  $('result-count').textContent = `显示 ${list.length} / ${projects.length} 个项目`;
 }
 
 function initFilters() {
@@ -75,6 +76,11 @@ function initFilters() {
       return (p.name + ' ' + p.desc + ' ' + p.topic).toLowerCase().includes(q);
     }));
     if (typeof history !== 'undefined' && history.replaceState) syncUrl();
+    if (typeof document !== 'undefined' && typeof document.title === 'string') {
+      document.title = (q || topic)
+        ? `${[topic, q].filter(Boolean).join(' · ')} — JAKE1266 零依赖开源工具集`
+        : 'JAKE1266 · 零依赖开源工具集';
+    }
   };
   $('q').addEventListener('input', apply);
   $('topic').addEventListener('change', apply);

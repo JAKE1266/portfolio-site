@@ -67,6 +67,7 @@
     input { flex: 1; min-width: 200px; }
     .pill { display: inline-block; background: #21262d; color: var(--muted); border-radius: 999px; padding: 2px 10px; font-size: .75rem; margin-right: 6px; }
     .empty { color: var(--muted); padding: 20px 0; }
+    .muted { color: var(--muted); font-size: .85rem; margin: 8px 0 12px; }
     footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: .88rem; }
     footer a { color: var(--accent); }
     @media (max-width: 600px) { h1 { font-size: 1.7rem; } header { padding-top: 32px; } }
@@ -97,9 +98,10 @@
   <section>
     <h2>全部工具</h2>
     <div class="controls">
-      <input id="q" type="search" placeholder="搜索项目名称或描述…" aria-label="搜索项目">
+      <input id="q" type="search" placeholder="搜索项目名称、描述或主题…" aria-label="搜索项目">
       <select id="topic" aria-label="按主题筛选"><option value="">全部主题</option></select>
     </div>
+    <p class="muted" id="result-count" aria-live="polite"></p>
     <div class="grid" id="projects"></div>
     <p class="empty" id="empty" hidden>没有匹配的项目。</p>
   </section>

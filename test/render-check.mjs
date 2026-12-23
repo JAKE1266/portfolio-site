@@ -1,12 +1,12 @@
 // Minimal DOM shim to execute app.js and verify it populates mount points.
 const elements = {};
-for (const id of ['stats', 'flagships', 'suites', 'projects', 'q', 'topic', 'empty']) {
+for (const id of ['stats', 'flagships', 'suites', 'projects', 'q', 'topic', 'empty', 'result-count']) {
   elements[id] = {
-    innerHTML: '', hidden: false, value: '',
+    innerHTML: '', textContent: '', hidden: false, value: '',
     addEventListener() {},
   };
 }
-globalThis.document = { getElementById: (id) => elements[id] || null };
+globalThis.document = { getElementById: (id) => elements[id] || null, title: '' };
 
 await import('../app.js');
 
@@ -23,4 +23,6 @@ for (const [id, re] of checks) {
   if (pass) ok++;
 }
 console.log(`rendered ${ok}/${checks.length} sections`);
+console.log(`result-count: ${elements['result-count'].textContent}`);
+if (!/^显示 \d+ \/ \d+/.test(elements['result-count'].textContent)) process.exit(1);
 if (ok !== checks.length) process.exit(1);
