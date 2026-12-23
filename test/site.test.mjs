@@ -60,6 +60,16 @@ test('no external script/CDN references anywhere', () => {
   assert.doesNotMatch(html, /cdn\.|unpkg|jsdelivr/i);
 });
 
+test('no project falls into the catch-all bucket', () => {
+  const data = read('data.js');
+  const projects = JSON.parse(data.match(/export const projects = (\[[\s\S]*?\]);/)[1]);
+  assert.ok(projects.length >= 70, `expected 70+ listed projects, got ${projects.length}`);
+  const stray = projects.filter((p) => p.topic === '其它工具');
+  assert.deepEqual(stray.map((p) => p.name), [], 'unclassified projects left in 其它工具');
+  const topics = new Set(projects.map((p) => p.topic));
+  assert.ok(topics.size >= 8, `expected 8+ topic buckets, got ${topics.size}`);
+});
+
 test('README explains deployment and regeneration', () => {
   const readme = read('README.md');
   assert.match(readme, /GitHub Pages/);
