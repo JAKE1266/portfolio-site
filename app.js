@@ -40,14 +40,16 @@ function renderSuites() {
 }
 
 const sortedProjects = [...projects].sort((a, b) =>
-  (b.stars || 0) - (a.stars || 0) || String(b.pushedAt).localeCompare(String(a.pushedAt)));
+  (b.stars || 0) - (a.stars || 0)
+  || Number(a.suiteCovered) - Number(b.suiteCovered)
+  || String(b.pushedAt).localeCompare(String(a.pushedAt)));
 
 function renderProjects(list) {
   $('projects').innerHTML = list.map((p) => `
     <a class="card" href="${esc(p.url)}" target="_blank" rel="noopener">
       <h3>${esc(p.name)} <span class="arrow">↗</span></h3>
       <p>${esc(p.desc || '零依赖命令行工具')}</p>
-      <div class="meta"><span class="pill">${esc(p.topic)}</span>${p.ci === 'success' ? 'CI 通过' : ''}</div>
+      <div class="meta"><span class="pill">${esc(p.topic)}</span>${p.ci === 'success' ? 'CI 通过' : ''}${p.suiteCovered ? ' <span class="pill">已并入套件</span>' : ''}</div>
     </a>`).join('');
   $('empty').hidden = list.length > 0;
 }

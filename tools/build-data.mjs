@@ -108,6 +108,16 @@ const topicOf = (repo) => {
   return '其它工具';
 };
 
+// Suite repos keep a "已并入" banner, and several of the listed repos are
+// thin aliases of a suite subcommand. Rank those behind the standalone tools.
+const SUITE_COVERED = new Set([
+  'text-norm', 'diff-lab', 'conf-check', 'md-linkcheck', 'repo-audit',
+  'git-changelog', 'log-sift', 'csv-lens', 'subtitle-toolkit',
+  'codec', 'unitconv', 'datecalc', 'hexview', 'wordwrap', 'passgen',
+  'namecase', 'jsonfmt', 'envcheck', 'checksum', 'colortool', 'ipcalc',
+  'csv2md', 'zhnum', 'diff-mini', 'cron-mini', 'toml-checker', 'wordfreq',
+]);
+
 const projects = audit.rows
   .filter((r) => !EXCLUDE.has(r.name))
   .map((r) => ({
@@ -119,6 +129,7 @@ const projects = audit.rows
     branch: r.branch,
     stars: r.stars || 0,
     pushedAt: r.pushedAt || '',
+    suiteCovered: SUITE_COVERED.has(r.name),
   }))
   .sort((a, b) => a.name.localeCompare(b.name));
 

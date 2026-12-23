@@ -90,7 +90,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:36:00Z"
+    "pushedAt": "2026-11-26T12:36:00Z",
+    "suiteCovered": false
   },
   {
     "name": "batchrename",
@@ -100,7 +101,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-29T04:13:48Z"
+    "pushedAt": "2026-11-29T04:13:48Z",
+    "suiteCovered": false
   },
   {
     "name": "cashbook",
@@ -110,7 +112,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-13T02:45:30Z"
+    "pushedAt": "2026-12-13T02:45:30Z",
+    "suiteCovered": false
   },
   {
     "name": "checksum",
@@ -120,7 +123,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T11:52:38Z"
+    "pushedAt": "2026-12-18T11:52:38Z",
+    "suiteCovered": true
   },
   {
     "name": "cjktable",
@@ -130,7 +134,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-28T15:08:42Z"
+    "pushedAt": "2026-11-28T15:08:42Z",
+    "suiteCovered": false
   },
   {
     "name": "cn-date",
@@ -140,7 +145,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-09T07:00:05Z"
+    "pushedAt": "2026-12-09T07:00:05Z",
+    "suiteCovered": false
   },
   {
     "name": "codec",
@@ -150,7 +156,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T13:44:01Z"
+    "pushedAt": "2026-12-18T13:44:01Z",
+    "suiteCovered": true
   },
   {
     "name": "colortool",
@@ -160,7 +167,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T12:02:40Z"
+    "pushedAt": "2026-12-18T12:02:40Z",
+    "suiteCovered": true
   },
   {
     "name": "cron-cut",
@@ -170,7 +178,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:36:04Z"
+    "pushedAt": "2026-11-26T12:36:04Z",
+    "suiteCovered": false
   },
   {
     "name": "cron-mini",
@@ -180,7 +189,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T12:59:04Z"
+    "pushedAt": "2026-12-18T12:59:04Z",
+    "suiteCovered": true
   },
   {
     "name": "crony",
@@ -190,7 +200,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-29T02:53:55Z"
+    "pushedAt": "2026-11-29T02:53:55Z",
+    "suiteCovered": false
   },
   {
     "name": "csv-lens",
@@ -200,7 +211,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T09:36:41Z"
+    "pushedAt": "2026-12-17T09:36:41Z",
+    "suiteCovered": true
   },
   {
     "name": "csv-pivot",
@@ -210,7 +222,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-09T07:00:10Z"
+    "pushedAt": "2026-12-09T07:00:10Z",
+    "suiteCovered": false
   },
   {
     "name": "csv2md",
@@ -220,7 +233,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T12:02:49Z"
+    "pushedAt": "2026-12-18T12:02:49Z",
+    "suiteCovered": true
   },
   {
     "name": "csvlint",
@@ -230,7 +244,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-12T14:18:30Z"
+    "pushedAt": "2026-12-12T14:18:30Z",
+    "suiteCovered": false
   },
   {
     "name": "csvq",
@@ -240,7 +255,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-28T15:01:36Z"
+    "pushedAt": "2026-11-28T15:01:36Z",
+    "suiteCovered": false
   },
   {
     "name": "datecalc",
@@ -250,7 +266,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T13:39:53Z"
+    "pushedAt": "2026-12-17T13:39:53Z",
+    "suiteCovered": true
   },
   {
     "name": "devbox",
@@ -260,7 +277,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-30T04:52:45Z"
+    "pushedAt": "2026-11-30T04:52:45Z",
+    "suiteCovered": false
   },
   {
     "name": "diff-lab",
@@ -270,7 +288,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T09:36:38Z"
+    "pushedAt": "2026-12-17T09:36:38Z",
+    "suiteCovered": true
   },
   {
     "name": "diff-mini",
@@ -280,7 +299,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T12:59:06Z"
+    "pushedAt": "2026-12-18T12:59:06Z",
+    "suiteCovered": true
   },
   {
     "name": "difftool",
@@ -290,7 +310,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-13T02:45:38Z"
+    "pushedAt": "2026-12-13T02:45:38Z",
+    "suiteCovered": false
   },
   {
     "name": "dir-tidy",
@@ -300,7 +321,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-09T07:00:38Z"
+    "pushedAt": "2026-12-09T07:00:38Z",
+    "suiteCovered": false
   },
   {
     "name": "dirsinc",
@@ -310,7 +332,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-29T02:25:20Z"
+    "pushedAt": "2026-11-29T02:25:20Z",
+    "suiteCovered": false
   },
   {
     "name": "dsh-doubao-ui",
@@ -320,7 +343,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 2,
-    "pushedAt": "2026-11-09T14:49:48Z"
+    "pushedAt": "2026-11-09T14:49:48Z",
+    "suiteCovered": false
   },
   {
     "name": "dsh-enable-all",
@@ -330,7 +354,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:47:39Z"
+    "pushedAt": "2026-11-26T12:47:39Z",
+    "suiteCovered": false
   },
   {
     "name": "dsh-free-lm-router",
@@ -340,7 +365,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:46:08Z"
+    "pushedAt": "2026-11-26T12:46:08Z",
+    "suiteCovered": false
   },
   {
     "name": "dsh-kimi-ui",
@@ -350,7 +376,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 2,
-    "pushedAt": "2026-11-09T14:49:51Z"
+    "pushedAt": "2026-11-09T14:49:51Z",
+    "suiteCovered": false
   },
   {
     "name": "dsh-nailong-ui",
@@ -360,7 +387,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-17T01:53:58Z"
+    "pushedAt": "2026-11-17T01:53:58Z",
+    "suiteCovered": false
   },
   {
     "name": "dsh-plugin-devkit",
@@ -370,7 +398,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:46:56Z"
+    "pushedAt": "2026-11-26T12:46:56Z",
+    "suiteCovered": false
   },
   {
     "name": "dsh-qq-ui",
@@ -380,7 +409,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:48:23Z"
+    "pushedAt": "2026-11-26T12:48:23Z",
+    "suiteCovered": false
   },
   {
     "name": "dsh-voice-memory",
@@ -390,7 +420,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:47:22Z"
+    "pushedAt": "2026-11-26T12:47:22Z",
+    "suiteCovered": false
   },
   {
     "name": "dsh-wechat-ui",
@@ -400,7 +431,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-09T09:24:21Z"
+    "pushedAt": "2026-11-09T09:24:21Z",
+    "suiteCovered": false
   },
   {
     "name": "duviz",
@@ -410,7 +442,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-28T15:01:42Z"
+    "pushedAt": "2026-11-28T15:01:42Z",
+    "suiteCovered": false
   },
   {
     "name": "emoji",
@@ -420,7 +453,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-12T14:18:49Z"
+    "pushedAt": "2026-12-12T14:18:49Z",
+    "suiteCovered": false
   },
   {
     "name": "envcheck",
@@ -430,7 +464,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T11:52:35Z"
+    "pushedAt": "2026-12-18T11:52:35Z",
+    "suiteCovered": true
   },
   {
     "name": "filedupe",
@@ -440,7 +475,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-30T01:07:12Z"
+    "pushedAt": "2026-11-30T01:07:12Z",
+    "suiteCovered": false
   },
   {
     "name": "filefind",
@@ -450,7 +486,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-29T00:53:47Z"
+    "pushedAt": "2026-11-29T00:53:47Z",
+    "suiteCovered": false
   },
   {
     "name": "filewatch",
@@ -460,7 +497,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-12T14:20:35Z"
+    "pushedAt": "2026-12-12T14:20:35Z",
+    "suiteCovered": false
   },
   {
     "name": "git-changelog",
@@ -470,7 +508,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 0,
-    "pushedAt": "2026-12-17T13:17:48Z"
+    "pushedAt": "2026-12-17T13:17:48Z",
+    "suiteCovered": true
   },
   {
     "name": "gitdash",
@@ -480,7 +519,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-13T02:45:46Z"
+    "pushedAt": "2026-12-13T02:45:46Z",
+    "suiteCovered": false
   },
   {
     "name": "gitignore-gen",
@@ -490,7 +530,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-12T14:18:58Z"
+    "pushedAt": "2026-12-12T14:18:58Z",
+    "suiteCovered": false
   },
   {
     "name": "hexview",
@@ -500,7 +541,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T13:39:50Z"
+    "pushedAt": "2026-12-17T13:39:50Z",
+    "suiteCovered": true
   },
   {
     "name": "html2md",
@@ -510,7 +552,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-09T07:00:14Z"
+    "pushedAt": "2026-12-09T07:00:14Z",
+    "suiteCovered": false
   },
   {
     "name": "httpoke",
@@ -520,7 +563,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-13T02:45:54Z"
+    "pushedAt": "2026-12-13T02:45:54Z",
+    "suiteCovered": false
   },
   {
     "name": "imgmark",
@@ -530,7 +574,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-09T07:00:50Z"
+    "pushedAt": "2026-12-09T07:00:50Z",
+    "suiteCovered": false
   },
   {
     "name": "ipcalc",
@@ -540,7 +585,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T12:02:43Z"
+    "pushedAt": "2026-12-18T12:02:43Z",
+    "suiteCovered": true
   },
   {
     "name": "json-query",
@@ -550,7 +596,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-09T07:00:18Z"
+    "pushedAt": "2026-12-09T07:00:18Z",
+    "suiteCovered": false
   },
   {
     "name": "jsonfmt",
@@ -560,7 +607,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T11:52:31Z"
+    "pushedAt": "2026-12-18T11:52:31Z",
+    "suiteCovered": true
   },
   {
     "name": "link-checkr",
@@ -570,7 +618,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:36:11Z"
+    "pushedAt": "2026-11-26T12:36:11Z",
+    "suiteCovered": false
   },
   {
     "name": "log-sift",
@@ -580,7 +629,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T09:36:47Z"
+    "pushedAt": "2026-12-17T09:36:47Z",
+    "suiteCovered": true
   },
   {
     "name": "logparse",
@@ -590,7 +640,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-12T14:19:17Z"
+    "pushedAt": "2026-12-12T14:19:17Z",
+    "suiteCovered": false
   },
   {
     "name": "md2img",
@@ -600,7 +651,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-09T07:00:42Z"
+    "pushedAt": "2026-12-09T07:00:42Z",
+    "suiteCovered": false
   },
   {
     "name": "mdown",
@@ -610,7 +662,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-28T15:01:48Z"
+    "pushedAt": "2026-11-28T15:01:48Z",
+    "suiteCovered": false
   },
   {
     "name": "mdtoc",
@@ -620,7 +673,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-30T02:22:29Z"
+    "pushedAt": "2026-11-30T02:22:29Z",
+    "suiteCovered": false
   },
   {
     "name": "mdwiki",
@@ -630,7 +684,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:36:13Z"
+    "pushedAt": "2026-11-26T12:36:13Z",
+    "suiteCovered": false
   },
   {
     "name": "msite",
@@ -640,7 +695,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-28T15:01:51Z"
+    "pushedAt": "2026-11-28T15:01:51Z",
+    "suiteCovered": false
   },
   {
     "name": "namecase",
@@ -650,7 +706,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T13:39:59Z"
+    "pushedAt": "2026-12-17T13:39:59Z",
+    "suiteCovered": true
   },
   {
     "name": "packpeek",
@@ -660,7 +717,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-30T05:07:54Z"
+    "pushedAt": "2026-11-30T05:07:54Z",
+    "suiteCovered": false
   },
   {
     "name": "passgen",
@@ -670,7 +728,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T13:39:43Z"
+    "pushedAt": "2026-12-17T13:39:43Z",
+    "suiteCovered": true
   },
   {
     "name": "pomo",
@@ -680,7 +739,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-28T15:24:24Z"
+    "pushedAt": "2026-11-28T15:24:24Z",
+    "suiteCovered": false
   },
   {
     "name": "portfolio-site",
@@ -690,7 +750,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 0,
-    "pushedAt": "2026-12-23T05:19:00Z"
+    "pushedAt": "2026-12-23T05:29:16Z",
+    "suiteCovered": false
   },
   {
     "name": "py-toolbox",
@@ -700,7 +761,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-28T15:01:26Z"
+    "pushedAt": "2026-11-28T15:01:26Z",
+    "suiteCovered": false
   },
   {
     "name": "quickjournal",
@@ -710,7 +772,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-28T15:50:22Z"
+    "pushedAt": "2026-11-28T15:50:22Z",
+    "suiteCovered": false
   },
   {
     "name": "quicktodo",
@@ -720,7 +783,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-28T15:02:19Z"
+    "pushedAt": "2026-11-28T15:02:19Z",
+    "suiteCovered": false
   },
   {
     "name": "srttool",
@@ -730,7 +794,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-12T14:19:27Z"
+    "pushedAt": "2026-12-12T14:19:27Z",
+    "suiteCovered": false
   },
   {
     "name": "statline",
@@ -740,7 +805,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-12T14:20:39Z"
+    "pushedAt": "2026-12-12T14:20:39Z",
+    "suiteCovered": false
   },
   {
     "name": "stopwatch",
@@ -750,7 +816,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-12T14:19:37Z"
+    "pushedAt": "2026-12-12T14:19:37Z",
+    "suiteCovered": false
   },
   {
     "name": "subtitle-kit",
@@ -760,7 +827,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-09T07:00:30Z"
+    "pushedAt": "2026-12-09T07:00:30Z",
+    "suiteCovered": false
   },
   {
     "name": "subtitle-toolkit",
@@ -770,7 +838,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T13:21:16Z"
+    "pushedAt": "2026-12-18T13:21:16Z",
+    "suiteCovered": true
   },
   {
     "name": "termplot",
@@ -780,7 +849,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-12T14:21:03Z"
+    "pushedAt": "2026-12-12T14:21:03Z",
+    "suiteCovered": false
   },
   {
     "name": "text-norm",
@@ -790,7 +860,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T09:36:43Z"
+    "pushedAt": "2026-12-17T09:36:43Z",
+    "suiteCovered": true
   },
   {
     "name": "toml-checker",
@@ -800,7 +871,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T12:51:54Z"
+    "pushedAt": "2026-12-18T12:51:54Z",
+    "suiteCovered": true
   },
   {
     "name": "unitconv",
@@ -810,7 +882,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T13:39:46Z"
+    "pushedAt": "2026-12-17T13:39:46Z",
+    "suiteCovered": true
   },
   {
     "name": "uptime-hud",
@@ -820,7 +893,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:36:18Z"
+    "pushedAt": "2026-11-26T12:36:18Z",
+    "suiteCovered": false
   },
   {
     "name": "webhook-lab",
@@ -830,7 +904,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-11-26T12:45:29Z"
+    "pushedAt": "2026-11-26T12:45:29Z",
+    "suiteCovered": false
   },
   {
     "name": "wordfilter",
@@ -840,7 +915,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-09T07:00:26Z"
+    "pushedAt": "2026-12-09T07:00:26Z",
+    "suiteCovered": false
   },
   {
     "name": "wordfreq",
@@ -850,7 +926,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T12:51:56Z"
+    "pushedAt": "2026-12-18T12:51:56Z",
+    "suiteCovered": true
   },
   {
     "name": "wordwrap",
@@ -860,7 +937,8 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-17T13:39:57Z"
+    "pushedAt": "2026-12-17T13:39:57Z",
+    "suiteCovered": true
   },
   {
     "name": "zhnum",
@@ -870,6 +948,7 @@ export const projects = [
     "ci": "success",
     "branch": "main",
     "stars": 1,
-    "pushedAt": "2026-12-18T12:14:41Z"
+    "pushedAt": "2026-12-18T12:14:41Z",
+    "suiteCovered": true
   }
 ];

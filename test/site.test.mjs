@@ -79,7 +79,7 @@ test('every innerHTML interpolation is escaped', () => {
       && !/^(s|p)\.(tests|stars)$/.test(expr)
       && !/^n$/.test(expr)
       && !/^label$/.test(expr)
-      && !/ternary|p\.ci ===/.test(expr));
+      && !/ternary|p\.ci ===|p\.suiteCovered/.test(expr));
   assert.deepEqual(bad, [], `unescaped interpolations: ${bad.join(' | ')}`);
   assert.match(app, /const esc = /);
 });
