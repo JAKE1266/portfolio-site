@@ -56,7 +56,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
   <text x="${left}" y="128" font-size="21" fill="#8b949e">命令行工具与库 · 测试驱动 · 中文文档 · 跨平台 CI</text>
 ${statsSvg}
 ${cards.join('\n')}
-  <text x="${left}" y="${H - 44}" font-size="20" fill="#8b949e">jake1266.github.io/portfolio-site</text>
+  <text x="${left}" y="${H - 44}" font-size="20" fill="#8b949e">jake1266.github.io</text>
   <text x="${W - 64}" y="${H - 44}" font-size="20" text-anchor="end" fill="#3fb950">${esc(stats.builtAt)}</text>
 </svg>
 `;
