@@ -70,6 +70,20 @@ test('no project falls into the catch-all bucket', () => {
   assert.ok(topics.size >= 8, `expected 8+ topic buckets, got ${topics.size}`);
 });
 
+test('every innerHTML interpolation is escaped', () => {
+  const app = read('app.js');
+  // `${esc(...)}` or a numeric field is fine; a bare string field is not
+  const bad = [...app.matchAll(/\$\{\s*([^}]+?)\s*\}/g)]
+    .map((m) => m[1])
+    .filter((expr) => !/^esc\(/.test(expr)
+      && !/^(s|p)\.(tests|stars)$/.test(expr)
+      && !/^n$/.test(expr)
+      && !/^label$/.test(expr)
+      && !/ternary|p\.ci ===/.test(expr));
+  assert.deepEqual(bad, [], `unescaped interpolations: ${bad.join(' | ')}`);
+  assert.match(app, /const esc = /);
+});
+
 test('README explains deployment and regeneration', () => {
   const readme = read('README.md');
   assert.match(readme, /GitHub Pages/);

@@ -88,7 +88,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/agnes-kit",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:36:00Z"
   },
   {
     "name": "batchrename",
@@ -96,7 +98,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/batchrename",
     "topic": "文件与系统",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-29T04:13:48Z"
   },
   {
     "name": "cashbook",
@@ -104,7 +108,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/cashbook",
     "topic": "效率与生活",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-13T02:45:30Z"
   },
   {
     "name": "checksum",
@@ -112,7 +118,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/checksum",
     "topic": "编码与换算",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T11:52:38Z"
   },
   {
     "name": "cjktable",
@@ -120,7 +128,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/cjktable",
     "topic": "媒体与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-28T15:08:42Z"
   },
   {
     "name": "cn-date",
@@ -128,7 +138,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/cn-date",
     "topic": "时间与效率",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-09T07:00:05Z"
   },
   {
     "name": "codec",
@@ -136,7 +148,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/codec",
     "topic": "编码与换算",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T13:44:01Z"
   },
   {
     "name": "colortool",
@@ -144,7 +158,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/colortool",
     "topic": "编码与换算",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T12:02:40Z"
   },
   {
     "name": "cron-cut",
@@ -152,7 +168,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/cron-cut",
     "topic": "时间与效率",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:36:04Z"
   },
   {
     "name": "cron-mini",
@@ -160,7 +178,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/cron-mini",
     "topic": "时间与效率",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T12:59:04Z"
   },
   {
     "name": "crony",
@@ -168,7 +188,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/crony",
     "topic": "时间与效率",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-29T02:53:55Z"
   },
   {
     "name": "csv-lens",
@@ -176,7 +198,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/csv-lens",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T09:36:41Z"
   },
   {
     "name": "csv-pivot",
@@ -184,7 +208,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/csv-pivot",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-09T07:00:10Z"
   },
   {
     "name": "csv2md",
@@ -192,7 +218,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/csv2md",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T12:02:49Z"
   },
   {
     "name": "csvlint",
@@ -200,7 +228,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/csvlint",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-12T14:18:30Z"
   },
   {
     "name": "csvq",
@@ -208,7 +238,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/csvq",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-28T15:01:36Z"
   },
   {
     "name": "datecalc",
@@ -216,7 +248,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/datecalc",
     "topic": "时间与效率",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T13:39:53Z"
   },
   {
     "name": "devbox",
@@ -224,7 +258,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/devbox",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-30T04:52:45Z"
   },
   {
     "name": "diff-lab",
@@ -232,7 +268,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/diff-lab",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T09:36:38Z"
   },
   {
     "name": "diff-mini",
@@ -240,7 +278,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/diff-mini",
     "topic": "媒体与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T12:59:06Z"
   },
   {
     "name": "difftool",
@@ -248,7 +288,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/difftool",
     "topic": "文档与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-13T02:45:38Z"
   },
   {
     "name": "dir-tidy",
@@ -256,7 +298,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dir-tidy",
     "topic": "文件与系统",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-09T07:00:38Z"
   },
   {
     "name": "dirsinc",
@@ -264,7 +308,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dirsinc",
     "topic": "文件与系统",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-29T02:25:20Z"
   },
   {
     "name": "dsh-doubao-ui",
@@ -272,7 +318,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dsh-doubao-ui",
     "topic": "DSH 生态",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 2,
+    "pushedAt": "2026-11-09T14:49:48Z"
   },
   {
     "name": "dsh-enable-all",
@@ -280,7 +328,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dsh-enable-all",
     "topic": "DSH 生态",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:47:39Z"
   },
   {
     "name": "dsh-free-lm-router",
@@ -288,7 +338,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dsh-free-lm-router",
     "topic": "DSH 生态",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:46:08Z"
   },
   {
     "name": "dsh-kimi-ui",
@@ -296,7 +348,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dsh-kimi-ui",
     "topic": "DSH 生态",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 2,
+    "pushedAt": "2026-11-09T14:49:51Z"
   },
   {
     "name": "dsh-nailong-ui",
@@ -304,7 +358,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dsh-nailong-ui",
     "topic": "DSH 生态",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-17T01:53:58Z"
   },
   {
     "name": "dsh-plugin-devkit",
@@ -312,7 +368,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dsh-plugin-devkit",
     "topic": "DSH 生态",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:46:56Z"
   },
   {
     "name": "dsh-qq-ui",
@@ -320,7 +378,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dsh-qq-ui",
     "topic": "DSH 生态",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:48:23Z"
   },
   {
     "name": "dsh-voice-memory",
@@ -328,7 +388,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dsh-voice-memory",
     "topic": "DSH 生态",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:47:22Z"
   },
   {
     "name": "dsh-wechat-ui",
@@ -336,7 +398,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/dsh-wechat-ui",
     "topic": "DSH 生态",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-09T09:24:21Z"
   },
   {
     "name": "duviz",
@@ -344,7 +408,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/duviz",
     "topic": "文件与系统",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-28T15:01:42Z"
   },
   {
     "name": "emoji",
@@ -352,7 +418,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/emoji",
     "topic": "媒体与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-12T14:18:49Z"
   },
   {
     "name": "envcheck",
@@ -360,7 +428,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/envcheck",
     "topic": "编码与换算",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T11:52:35Z"
   },
   {
     "name": "filedupe",
@@ -368,7 +438,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/filedupe",
     "topic": "文件与系统",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-30T01:07:12Z"
   },
   {
     "name": "filefind",
@@ -376,7 +448,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/filefind",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-29T00:53:47Z"
   },
   {
     "name": "filewatch",
@@ -384,7 +458,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/filewatch",
     "topic": "文件与系统",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-12T14:20:35Z"
   },
   {
     "name": "git-changelog",
@@ -392,7 +468,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/git-changelog",
     "topic": "Git 与发布",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 0,
+    "pushedAt": "2026-12-17T13:17:48Z"
   },
   {
     "name": "gitdash",
@@ -400,7 +478,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/gitdash",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-13T02:45:46Z"
   },
   {
     "name": "gitignore-gen",
@@ -408,7 +488,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/gitignore-gen",
     "topic": "Git 与发布",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-12T14:18:58Z"
   },
   {
     "name": "hexview",
@@ -416,7 +498,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/hexview",
     "topic": "文件与系统",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T13:39:50Z"
   },
   {
     "name": "html2md",
@@ -424,7 +508,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/html2md",
     "topic": "文档与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-09T07:00:14Z"
   },
   {
     "name": "httpoke",
@@ -432,7 +518,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/httpoke",
     "topic": "网络与服务",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-13T02:45:54Z"
   },
   {
     "name": "imgmark",
@@ -440,7 +528,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/imgmark",
     "topic": "媒体与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-09T07:00:50Z"
   },
   {
     "name": "ipcalc",
@@ -448,7 +538,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/ipcalc",
     "topic": "网络与服务",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T12:02:43Z"
   },
   {
     "name": "json-query",
@@ -456,7 +548,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/json-query",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-09T07:00:18Z"
   },
   {
     "name": "jsonfmt",
@@ -464,7 +558,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/jsonfmt",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T11:52:31Z"
   },
   {
     "name": "link-checkr",
@@ -472,7 +568,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/link-checkr",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:36:11Z"
   },
   {
     "name": "log-sift",
@@ -480,7 +578,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/log-sift",
     "topic": "时间与效率",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T09:36:47Z"
   },
   {
     "name": "logparse",
@@ -488,7 +588,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/logparse",
     "topic": "时间与效率",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-12T14:19:17Z"
   },
   {
     "name": "md2img",
@@ -496,7 +598,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/md2img",
     "topic": "文档与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-09T07:00:42Z"
   },
   {
     "name": "mdown",
@@ -504,7 +608,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/mdown",
     "topic": "文档与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-28T15:01:48Z"
   },
   {
     "name": "mdtoc",
@@ -512,7 +618,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/mdtoc",
     "topic": "Git 与发布",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-30T02:22:29Z"
   },
   {
     "name": "mdwiki",
@@ -520,7 +628,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/mdwiki",
     "topic": "文档与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:36:13Z"
   },
   {
     "name": "msite",
@@ -528,7 +638,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/msite",
     "topic": "文档与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-28T15:01:51Z"
   },
   {
     "name": "namecase",
@@ -536,7 +648,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/namecase",
     "topic": "编码与换算",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T13:39:59Z"
   },
   {
     "name": "packpeek",
@@ -544,7 +658,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/packpeek",
     "topic": "文件与系统",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-30T05:07:54Z"
   },
   {
     "name": "passgen",
@@ -552,7 +668,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/passgen",
     "topic": "编码与换算",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T13:39:43Z"
   },
   {
     "name": "pomo",
@@ -560,15 +678,19 @@ export const projects = [
     "url": "https://github.com/JAKE1266/pomo",
     "topic": "效率与生活",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-28T15:24:24Z"
   },
   {
     "name": "portfolio-site",
-    "desc": "????????????:GitHub Pages ????,??/??/????",
+    "desc": "JAKE1266 项目集入口：GitHub Pages 落地页，按 12 个主题筛选/搜索 80+ 零依赖开源工具",
     "url": "https://github.com/JAKE1266/portfolio-site",
     "topic": "站点与门户",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 0,
+    "pushedAt": "2026-12-23T05:19:00Z"
   },
   {
     "name": "py-toolbox",
@@ -576,7 +698,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/py-toolbox",
     "topic": "Python 工具箱",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-28T15:01:26Z"
   },
   {
     "name": "quickjournal",
@@ -584,7 +708,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/quickjournal",
     "topic": "效率与生活",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-28T15:50:22Z"
   },
   {
     "name": "quicktodo",
@@ -592,7 +718,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/quicktodo",
     "topic": "效率与生活",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-28T15:02:19Z"
   },
   {
     "name": "srttool",
@@ -600,7 +728,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/srttool",
     "topic": "媒体与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-12T14:19:27Z"
   },
   {
     "name": "statline",
@@ -608,7 +738,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/statline",
     "topic": "编码与换算",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-12T14:20:39Z"
   },
   {
     "name": "stopwatch",
@@ -616,7 +748,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/stopwatch",
     "topic": "效率与生活",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-12T14:19:37Z"
   },
   {
     "name": "subtitle-kit",
@@ -624,7 +758,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/subtitle-kit",
     "topic": "媒体与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-09T07:00:30Z"
   },
   {
     "name": "subtitle-toolkit",
@@ -632,7 +768,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/subtitle-toolkit",
     "topic": "媒体与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T13:21:16Z"
   },
   {
     "name": "termplot",
@@ -640,7 +778,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/termplot",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-12T14:21:03Z"
   },
   {
     "name": "text-norm",
@@ -648,7 +788,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/text-norm",
     "topic": "文档与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T09:36:43Z"
   },
   {
     "name": "toml-checker",
@@ -656,7 +798,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/toml-checker",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T12:51:54Z"
   },
   {
     "name": "unitconv",
@@ -664,7 +808,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/unitconv",
     "topic": "数据与配置",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T13:39:46Z"
   },
   {
     "name": "uptime-hud",
@@ -672,7 +818,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/uptime-hud",
     "topic": "网络与服务",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:36:18Z"
   },
   {
     "name": "webhook-lab",
@@ -680,7 +828,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/webhook-lab",
     "topic": "网络与服务",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-11-26T12:45:29Z"
   },
   {
     "name": "wordfilter",
@@ -688,7 +838,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/wordfilter",
     "topic": "媒体与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-09T07:00:26Z"
   },
   {
     "name": "wordfreq",
@@ -696,7 +848,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/wordfreq",
     "topic": "编码与换算",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T12:51:56Z"
   },
   {
     "name": "wordwrap",
@@ -704,7 +858,9 @@ export const projects = [
     "url": "https://github.com/JAKE1266/wordwrap",
     "topic": "媒体与文本",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-17T13:39:57Z"
   },
   {
     "name": "zhnum",
@@ -712,6 +868,8 @@ export const projects = [
     "url": "https://github.com/JAKE1266/zhnum",
     "topic": "编码与换算",
     "ci": "success",
-    "branch": "main"
+    "branch": "main",
+    "stars": 1,
+    "pushedAt": "2026-12-18T12:14:41Z"
   }
 ];

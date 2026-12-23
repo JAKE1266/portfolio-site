@@ -3,6 +3,11 @@ import { stats, flagships, suites, projects } from './data.js';
 
 const $ = (id) => document.getElementById(id);
 
+// Escape text that goes into innerHTML (repo descriptions come from GitHub).
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+}[c]));
+
 function renderStats() {
   const rows = [
     [stats.repos, '个仓库'],
@@ -17,41 +22,44 @@ function renderStats() {
 function renderFlagships() {
   $('flagships').innerHTML = flagships.map((p) => `
     <article class="flag">
-      <h3><a href="${p.url}" target="_blank" rel="noopener">${p.name}</a></h3>
-      <div class="tagline">${p.tagline}</div>
-      <p>${p.detail}</p>
-      <div class="cmd">${p.name}</div>
+      <h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></h3>
+      <div class="tagline">${esc(p.tagline)}</div>
+      <p>${esc(p.detail)}</p>
+      <div class="cmd">${esc(p.name)}</div>
     </article>`).join('');
 }
 
 function renderSuites() {
   $('suites').innerHTML = suites.map((s) => `
-    <a class="card" href="${s.url}" target="_blank" rel="noopener">
-      <h3>${s.name} <span class="arrow">↗</span></h3>
-      <p>${s.tagline}</p>
-      <p style="margin-top:6px;font-size:.82rem">${s.detail}</p>
+    <a class="card" href="${esc(s.url)}" target="_blank" rel="noopener">
+      <h3>${esc(s.name)} <span class="arrow">↗</span></h3>
+      <p>${esc(s.tagline)}</p>
+      <p style="margin-top:6px;font-size:.82rem">${esc(s.detail)}</p>
       <div class="meta">${s.tests} 项测试 · 零依赖</div>
     </a>`).join('');
 }
 
+const sortedProjects = [...projects].sort((a, b) =>
+  (b.stars || 0) - (a.stars || 0) || String(b.pushedAt).localeCompare(String(a.pushedAt)));
+
 function renderProjects(list) {
   $('projects').innerHTML = list.map((p) => `
-    <a class="card" href="${p.url}" target="_blank" rel="noopener">
-      <h3>${p.name} <span class="arrow">↗</span></h3>
-      <p>${p.desc || '零依赖命令行工具'}</p>
-      <div class="meta"><span class="pill">${p.topic}</span>${p.ci === 'success' ? 'CI 通过' : ''}</div>
+    <a class="card" href="${esc(p.url)}" target="_blank" rel="noopener">
+      <h3>${esc(p.name)} <span class="arrow">↗</span></h3>
+      <p>${esc(p.desc || '零依赖命令行工具')}</p>
+      <div class="meta"><span class="pill">${esc(p.topic)}</span>${p.ci === 'success' ? 'CI 通过' : ''}</div>
     </a>`).join('');
   $('empty').hidden = list.length > 0;
 }
 
 function initFilters() {
   const topics = [...new Set(projects.map((p) => p.topic))].sort();
-  $('topic').innerHTML += topics.map((t) => `<option value="${t}">${t}</option>`).join('');
+  $('topic').innerHTML += topics.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
 
   const apply = () => {
     const q = $('q').value.trim().toLowerCase();
     const topic = $('topic').value;
-    renderProjects(projects.filter((p) => {
+    renderProjects(sortedProjects.filter((p) => {
       if (topic && p.topic !== topic) return false;
       if (!q) return true;
       return (p.name + ' ' + p.desc).toLowerCase().includes(q);
@@ -59,7 +67,7 @@ function initFilters() {
   };
   $('q').addEventListener('input', apply);
   $('topic').addEventListener('change', apply);
-  renderProjects(projects);
+  renderProjects(sortedProjects);
 }
 
 renderStats();

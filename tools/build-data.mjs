@@ -117,6 +117,8 @@ const projects = audit.rows
     topic: topicOf(r),
     ci: r.ci,
     branch: r.branch,
+    stars: r.stars || 0,
+    pushedAt: r.pushedAt || '',
   }))
   .sort((a, b) => a.name.localeCompare(b.name));
 
