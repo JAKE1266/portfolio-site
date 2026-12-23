@@ -103,6 +103,18 @@ test('README explains deployment and regeneration', () => {
   assert.match(readme, /零依赖/);
 });
 
+test('SEO files exist and point to the root domain', () => {
+  const html = read('index.html');
+  assert.match(html, /<meta name="theme-color" content="#0d1117">/);
+  assert.match(html, /<link rel="icon" type="image\/svg\+xml" href="assets\/favicon\.svg">/);
+  const robots = read('robots.txt');
+  assert.match(robots, /Sitemap: https:\/\/jake1266\.github\.io\/sitemap\.xml/);
+  const sitemap = read('sitemap.xml');
+  assert.match(sitemap, /<loc>https:\/\/jake1266\.github\.io\/<\/loc>/);
+  assert.match(sitemap, /\?topic=/);
+  assert.ok(read('assets/favicon.svg').includes('<svg '));
+});
+
 test('social card is generated and wired into og/twitter meta', () => {
   const html = read('index.html');
   const svg = read('assets/og-card.svg');

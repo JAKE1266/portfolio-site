@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jake1266.github.io/sitemap.xml

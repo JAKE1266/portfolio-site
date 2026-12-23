@@ -30,6 +30,7 @@ node _portfolio/audit.mjs          # 先拉取 GitHub 最新状态
 node portfolio-site/tools/build-data.mjs
 node portfolio-site/tools/build-og.mjs      # 重新生成 assets/og-card.svg
 node portfolio-site/tools/build-og-png.mjs  # 光栅化为 assets/og-card.png(需本机 Edge/Chrome)
+node portfolio-site/tools/build-seo.mjs     # 生成 robots.txt / sitemap.xml
 ```
 
 ## 部署到 GitHub Pages
@@ -48,4 +49,4 @@ node portfolio-site/test/render-check.mjs
 
 [MIT](LICENSE)
 
-全部项目索引：<https://jake1266.github.io/portfolio-site/>
+全部项目索引：<https://jake1266.github.io/>
