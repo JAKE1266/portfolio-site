@@ -58,6 +58,14 @@ function initFilters() {
   const topics = [...new Set(projects.map((p) => p.topic))].sort();
   $('topic').innerHTML += topics.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
 
+  const syncUrl = () => {
+    const params = new URLSearchParams(location.search);
+    if ($('topic').value) params.set('topic', $('topic').value); else params.delete('topic');
+    if ($('q').value.trim()) params.set('q', $('q').value.trim()); else params.delete('q');
+    const qs = params.toString();
+    history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+  };
+
   const apply = () => {
     const q = $('q').value.trim().toLowerCase();
     const topic = $('topic').value;
@@ -66,6 +74,7 @@ function initFilters() {
       if (!q) return true;
       return (p.name + ' ' + p.desc + ' ' + p.topic).toLowerCase().includes(q);
     }));
+    if (typeof history !== 'undefined' && history.replaceState) syncUrl();
   };
   $('q').addEventListener('input', apply);
   $('topic').addEventListener('change', apply);
