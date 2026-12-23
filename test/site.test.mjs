@@ -66,3 +66,20 @@ test('README explains deployment and regeneration', () => {
   assert.match(readme, /build-data\.mjs/);
   assert.match(readme, /零依赖/);
 });
+
+test('social card is generated and wired into og/twitter meta', () => {
+  const html = read('index.html');
+  const svg = read('assets/og-card.svg');
+  assert.match(svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" width="1200" height="630"/);
+  assert.match(svg, /JAKE1266/);
+  assert.match(svg, /conf-check/);
+  assert.match(html, /property="og:image" content="https:\/\/jake1266\.github\.io\/portfolio-site\/assets\/og-card\.svg"/);
+  assert.match(html, /name="twitter:card" content="summary_large_image"/);
+  assert.ok(html.includes(`<meta name="twitter:image" content="https://jake1266.github.io/portfolio-site/assets/og-card.svg">`));
+  // the card's numbers must track data.js, not a stale hand-written copy
+  const data = read('data.js');
+  const repos = data.match(/"repos": (\d+)/)[1];
+  const tests = data.match(/"tests": (\d+)/)[1];
+  assert.ok(svg.includes(`>${repos}</text>`), 'og card repos number out of sync with data.js');
+  assert.ok(svg.includes(`>${tests}</text>`), 'og card tests number out of sync with data.js');
+});
