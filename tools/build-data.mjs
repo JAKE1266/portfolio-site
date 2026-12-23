@@ -92,7 +92,6 @@ const TOPIC_OVERRIDES = {
   'text-norm': '文档与文本',
   'codec': '编码与换算',
 };
-
 const topicOf = (repo) => {
   if (TOPIC_OVERRIDES[repo.name]) return TOPIC_OVERRIDES[repo.name];
   const d = (repo.desc || '').toLowerCase();

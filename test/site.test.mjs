@@ -84,6 +84,15 @@ test('every innerHTML interpolation is escaped', () => {
   assert.match(app, /const esc = /);
 });
 
+test('app supports ?topic= and ?q= deep links', () => {
+  const app = read('app.js');
+  assert.match(app, /new URLSearchParams\(location\.search\)/);
+  assert.match(app, /params\.get\('topic'\)/);
+  assert.match(app, /params\.get\('q'\)/);
+  // render-check runs app.js without a location object: must not throw
+  assert.match(app, /typeof location !== 'undefined'/);
+});
+
 test('README explains deployment and regeneration', () => {
   const readme = read('README.md');
   assert.match(readme, /GitHub Pages/);

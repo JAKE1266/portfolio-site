@@ -64,12 +64,22 @@ function initFilters() {
     renderProjects(sortedProjects.filter((p) => {
       if (topic && p.topic !== topic) return false;
       if (!q) return true;
-      return (p.name + ' ' + p.desc).toLowerCase().includes(q);
+      return (p.name + ' ' + p.desc + ' ' + p.topic).toLowerCase().includes(q);
     }));
   };
   $('q').addEventListener('input', apply);
   $('topic').addEventListener('change', apply);
   renderProjects(sortedProjects);
+
+  // ?topic=数据与配置 / ?q=json deep links (guarded: render-check runs without location)
+  if (typeof location !== 'undefined') {
+    const params = new URLSearchParams(location.search);
+    const pt = params.get('topic');
+    const pq = params.get('q');
+    if (pt && topics.includes(pt)) $('topic').value = pt;
+    if (pq) $('q').value = pq;
+    if (pt || pq) apply();
+  }
 }
 
 renderStats();
