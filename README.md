@@ -10,7 +10,7 @@
 - **数据驱动**：`data.js` 由 `_portfolio/audit.json`（GitHub 实测快照）生成，数字不靠手写
 - **旗舰优先**：首屏展示 4 个推荐项目，其次是 2 个套件入口，最后是全部工具
 - **搜索 + 主题筛选**：纯前端，零依赖
-- **SEO 友好**：中文 `lang`、`description`、Open Graph、canonical、社交分享卡片 `og:image`（`assets/og-card.svg`，1200×630）
+- **SEO 友好**：中文 `lang`、`description`、Open Graph、canonical、社交分享卡片 `og:image`（`assets/og-card.png`，1200×630；SVG 源文件为 `og-card.svg`，平台不认 SVG 故页面指向 PNG）
 - **无 JS 降级**：`<noscript>` 提示
 - **零第三方依赖**：无 CDN、无框架、无构建步骤
 
@@ -27,7 +27,8 @@ python -m http.server 8000
 ```bash
 node _portfolio/audit.mjs          # 先拉取 GitHub 最新状态
 node portfolio-site/tools/build-data.mjs
-node portfolio-site/tools/build-og.mjs   # 同步更新社交分享卡片 assets/og-card.svg
+node portfolio-site/tools/build-og.mjs      # 重新生成 assets/og-card.svg
+node portfolio-site/tools/build-og-png.mjs  # 光栅化为 assets/og-card.png(需本机 Edge/Chrome)
 ```
 
 ## 部署到 GitHub Pages

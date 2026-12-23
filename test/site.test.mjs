@@ -73,9 +73,15 @@ test('social card is generated and wired into og/twitter meta', () => {
   assert.match(svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" width="1200" height="630"/);
   assert.match(svg, /JAKE1266/);
   assert.match(svg, /conf-check/);
-  assert.match(html, /property="og:image" content="https:\/\/jake1266\.github\.io\/portfolio-site\/assets\/og-card\.svg"/);
+  assert.match(html, /property="og:image" content="https:\/\/jake1266\.github\.io\/portfolio-site\/assets\/og-card\.png"/);
+  assert.match(html, /property="og:image:type" content="image\/png"/);
   assert.match(html, /name="twitter:card" content="summary_large_image"/);
-  assert.ok(html.includes(`<meta name="twitter:image" content="https://jake1266.github.io/portfolio-site/assets/og-card.svg">`));
+  assert.ok(html.includes(`<meta name="twitter:image" content="https://jake1266.github.io/portfolio-site/assets/og-card.png">`));
+  // PNG must exist and be a 1200x630 PNG (X/Facebook do not accept SVG)
+  const png = fs.readFileSync(path.join(ROOT, 'assets', 'og-card.png'));
+  assert.deepEqual([...png.subarray(0, 8)], [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+  assert.equal(png.readUInt32BE(16), 1200);
+  assert.equal(png.readUInt32BE(20), 630);
   // the card's numbers must track data.js, not a stale hand-written copy
   const data = read('data.js');
   const repos = data.match(/"repos": (\d+)/)[1];
