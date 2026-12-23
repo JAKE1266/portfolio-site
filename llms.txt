@@ -1,0 +1,141 @@
+# JAKE1266 — Zero-Dependency Open-Source Tool Collection
+
+> 86 public repositories, 1066 unit tests across the two suites, 85/85 latest CI runs passing. All tools use only Node.js or Python standard libraries, are test-driven, have Chinese documentation and MIT license. Live searchable index: https://jake1266.github.io/
+
+## Recommended entry points
+
+- [devkit](https://github.com/JAKE1266/devkit): Node 开发者工具箱 · 9 个子命令 — norm / diff / config / links / audit / changelog / log / csv / sub (305 tests).
+- [pykit](https://github.com/JAKE1266/pykit): Python 工具箱 · 18 个子命令 — codec / unitconv / datecalc / hexview / wordwrap / passgen / namecase / ... (345 tests).
+
+## Flagship projects
+
+- [conf-check](https://github.com/JAKE1266/conf-check): 一个命令，检查所有格式的配置 — YAML / TOML / JSON / .env / INI 统一解析；跨格式语义 diff 是独有能力。 (97 tests).
+- [md-linkcheck](https://github.com/JAKE1266/md-linkcheck): 找出你自己 Markdown 里的死链 — 本地死链、损坏锚点、未定义引用；代码块内的链接自动跳过。 (48 tests).
+- [repo-audit](https://github.com/JAKE1266/repo-audit): 发布前仓库体检 — 只读已跟踪文件，检查密钥、构建产物、大文件、package.json 路径、明文密钥。 (41 tests).
+- [agnes-video-studio](https://github.com/JAKE1266/agnes-video-studio): 本地 AI 视频生成工作台 — 双站多 Key、分镜工作流、音乐 MV、配乐合成、字幕烧录。 (230 tests).
+
+## Live demos (no install)
+
+- [DevBox](https://jake1266.github.io/devbox/): browser-based JSON formatter, timestamp converter, Base64/URL codec, hash, color converter and UUID generator.
+
+## All tools by topic
+
+### 编码与换算
+
+- [checksum](https://github.com/JAKE1266/checksum): 零依赖的批量校验和工具:生成 sha256sum 兼容清单并逐条校验 (merged into a suite; historical reference).
+- [codec](https://github.com/JAKE1266/codec): 零依赖的编解码命令行工具:base64/hex/url 编码与解码,宽容输入(缺 padding、分隔符、0x 前缀), (merged into a suite; historical reference).
+- [colortool](https://github.com/JAKE1266/colortool): 零依赖的颜色换算与对比度命令行工具:hex/rgb/hsl 互转、WCAG 对比度、文字用色建议、明暗调整 (merged into a suite; historical reference).
+- [envcheck](https://github.com/JAKE1266/envcheck): 零依赖的 .env 环境变量文件校验：重复键、空值、命名规范、必填键 (merged into a suite; historical reference).
+- [namecase](https://github.com/JAKE1266/namecase): 零依赖命名风格转换器:snake / camel / Pascal / kebab / UPPER_SNAKE 互转 (merged into a suite; historical reference).
+- [passgen](https://github.com/JAKE1266/passgen): 零依赖的密码与口令短语生成命令行工具:系统熵源、字符类保证、约束熵估算 (merged into a suite; historical reference).
+- [statline](https://github.com/JAKE1266/statline): 零运行时依赖的统计摘要：管道丢一串数字进来，得到 min/max/均值/中位数/标准差/百分位 + 直方图.
+- [wordfreq](https://github.com/JAKE1266/wordfreq): 零依赖的中英混排词频统计：英文按词、中文单字加双字组合，表格直接看结果 (merged into a suite; historical reference).
+- [zhnum](https://github.com/JAKE1266/zhnum): 中文数字转换工具 (merged into a suite; historical reference).
+
+### 媒体与文本
+
+- [cjktable](https://github.com/JAKE1266/cjktable): 让中文在等宽终端里真正对齐的排版微库（CJK 宽度感知）.
+- [diff-mini](https://github.com/JAKE1266/diff-mini): 零依赖的文本对比工具：difflib 的精心封装，三种输出模式，为中文文本优化对齐 (merged into a suite; historical reference).
+- [emoji](https://github.com/JAKE1266/emoji): 零依赖的 emoji 处理命令行工具:剥离/提取/计数/描述,国旗与 ZWJ 序列按一个表情聚类.
+- [imgmark](https://github.com/JAKE1266/imgmark): 批量图片水印 CLI：平铺、角标、居中，支持透明度、旋转与中文字体.
+- [srttool](https://github.com/JAKE1266/srttool): 零依赖的 SRT 字幕处理命令行工具:时间平移/倍速缩放/去 HTML 标签/统计,默认预览.
+- [subtitle-kit](https://github.com/JAKE1266/subtitle-kit): 零依赖的字幕处理工具箱：纯 Python 标准库实现的命令行 + 库，处理短视频字幕杂活.
+- [subtitle-toolkit](https://github.com/JAKE1266/subtitle-toolkit): 零依赖字幕工具箱：SRT/VTT/LRC 解析互转、平移/缩放/校验，CLI 可用 (merged into a suite; historical reference).
+- [wordfilter](https://github.com/JAKE1266/wordfilter): 零依赖的敏感词 / 关键词 DFA 过滤库：适用于聊天审核、评论过滤、内容质检.
+- [wordwrap](https://github.com/JAKE1266/wordwrap): 零依赖的按显示宽度换行命令行工具:中文按 2 列计、组合字符不拆开(内嵌同系列 cjktable 内核) (merged into a suite; historical reference).
+
+### 时间与效率
+
+- [cn-date](https://github.com/JAKE1266/cn-date): 零依赖的中文自然语言日期解析：把「明天下午3点」「下周一」「3天后晚上8点半」变成 datetime.
+- [cron-cut](https://github.com/JAKE1266/cron-cut): 零依赖定时任务面板：5 字段 cron 解析、确定性调度引擎、任务持久化、CLI daemon + Web 面板.
+- [cron-mini](https://github.com/JAKE1266/cron-mini): 零依赖的 cron 表达式解析与调度计算库：下次执行时间、区间迭代、中文解释，5 字段标准语法 (merged into a suite; historical reference).
+- [crony](https://github.com/JAKE1266/crony): 零依赖的 cron 表达式解析与下次执行时间计算，带中文人话解释.
+- [datecalc](https://github.com/JAKE1266/datecalc): 零依赖的日期计算命令行工具:加减时长(月末钳位)/差值/工作日统计/星期查询,支持 today 等相对词 (merged into a suite; historical reference).
+- [log-sift](https://github.com/JAKE1266/log-sift): 零依赖日志过滤/高亮：流式逐行读取（内存恒定）、级别/正则/时间窗组合过滤、统计、tail 跟随 (merged into a suite; historical reference).
+- [logparse](https://github.com/JAKE1266/logparse): 零依赖的 Web 访问日志分析命令行工具:解析 Apache/nginx combined 格式,状态码/IP/路径 T.
+
+### 数据与配置
+
+- [agnes-kit](https://github.com/JAKE1266/agnes-kit): 从 agnes-video-studio 提炼的零依赖 Node.js 服务组件库：原子 JSON 存储、Key 轮询池.
+- [csv-lens](https://github.com/JAKE1266/csv-lens): 零依赖 CSV 分析器：RFC4180 解析（引号/多行字段/流式）、类型推断、列统计，CLI 摘要 + Web 表格预 (merged into a suite; historical reference).
+- [csv-pivot](https://github.com/JAKE1266/csv-pivot): 零依赖 CSV 分组透视：多列 group by、8 种聚合、排序 Top、CJK 表格.
+- [csv2md](https://github.com/JAKE1266/csv2md): 零依赖的 CSV → Markdown 表格转换器:分隔符自动嗅探、竖线安全转义、列对齐可调 (merged into a suite; historical reference).
+- [csvlint](https://github.com/JAKE1266/csvlint): 零依赖的 CSV 数据质量校验命令行工具:表头重复/列名缺失/行列参差/类型混杂/重复行/缺失值,六项规则.
+- [csvq](https://github.com/JAKE1266/csvq): 用 SQL 查询 CSV：单命令、即写即查，基于标准库 sqlite3，终端中文对齐.
+- [devbox](https://github.com/JAKE1266/devbox): DevBox 前端开发工具箱：JSON 格式化、时间戳转换、URL/Base64 编解码、SHA 哈希、颜色转换、UUI.
+- [diff-lab](https://github.com/JAKE1266/diff-lab): 零依赖结构化 diff：行级 LCS（统一/并排视图）、JSON 语义 diff 路径，CLI + Web 粘贴对比 (merged into a suite; historical reference).
+- [filefind](https://github.com/JAKE1266/filefind): 零依赖的文件搜索命令行工具：递归目录树，按通配符 / 大小 / 修改时间过滤，支持 JSON 输出（Python 标准库.
+- [gitdash](https://github.com/JAKE1266/gitdash): 零依赖终端 Git 仓库状态面板，支持 JSON、监视模式与跨平台 CI.
+- [json-query](https://github.com/JAKE1266/json-query): 零依赖的 JSON 点分路径查询：一条命令从 JSON 里取值，支持数组下标、切片与 [*] 通配.
+- [jsonfmt](https://github.com/JAKE1266/jsonfmt): 零依赖的 JSON 校验与格式化命令行工具:精准报错定位(行/列)、美化/压缩/键排序、点路径取值、结构画像 (merged into a suite; historical reference).
+- [link-checkr](https://github.com/JAKE1266/link-checkr): 零依赖死链检查器：限深限速同域 BFS、重定向链追踪、死链/超时分组报告，CLI + JSON 导出.
+- [termplot](https://github.com/JAKE1266/termplot): 零依赖的终端数据图表：管道丢进来，折线/柱状/散点立刻画出来.
+- [toml-checker](https://github.com/JAKE1266/toml-checker): TOML 校验与摘要工具：Python 3.11+ 用标准库 tomllib，3.9/3.10 用内嵌 tomli，零第 (merged into a suite; historical reference).
+- [unitconv](https://github.com/JAKE1266/unitconv): 零依赖的单位换算命令行工具:长度/质量/温度/数据/面积/体积/速度,温度走开尔文锚定,跨类拒绝 (merged into a suite; historical reference).
+
+### 网络与服务
+
+- [httpoke](https://github.com/JAKE1266/httpoke): 零依赖的 HTTP 接口调试命令行工具：计时分解、响应头表格、重定向链.
+- [ipcalc](https://github.com/JAKE1266/ipcalc): 零依赖的子网计算器：网络地址 / 广播 / 掩码 / 可用主机 / 子网切分 (merged into a suite; historical reference).
+- [uptime-hud](https://github.com/JAKE1266/uptime-hud): 零依赖本地站点健康监控：定时探测 + 历史落盘 + Web 仪表盘（CLI 启动）.
+- [webhook-lab](https://github.com/JAKE1266/webhook-lab): 零依赖本地 webhook 检查器：任意路径接收请求落盘、Web 查看、重放 curl、模拟响应.
+
+### 文档与文本
+
+- [difftool](https://github.com/JAKE1266/difftool): 零依赖的文本差异工具：unified / 并排 / 词级三种模式，相似度与统计一行看全.
+- [html2md](https://github.com/JAKE1266/html2md): HTML 转 Markdown —— 只用标准库 html.parser 实现的流式转换器，为把网页内容收进 Markd.
+- [md2img](https://github.com/JAKE1266/md2img): Markdown 转分享卡片图：一条命令把 Markdown 变成排版精致的分享卡片（金句卡 / 知识卡 / 观点速递）.
+- [mdown](https://github.com/JAKE1266/mdown): 零运行时依赖的 Markdown → HTML 转换器：自研解析器、双主题、XSS 安全转义.
+- [mdwiki](https://github.com/JAKE1266/mdwiki): 零依赖 Markdown 本地 Wiki：最小渲染器（XSS 安全）、[[wikilink]] 反链、全文搜索、CLI .
+- [msite](https://github.com/JAKE1266/msite): 把一个目录的 Markdown 变成带侧边导航与主题的静态文档站.
+- [text-norm](https://github.com/JAKE1266/text-norm): 零依赖的文本编码与换行符规范化工具:探测 BOM/编码/CRLF-LF、检查与原地修正、逐行 diff (merged into a suite; historical reference).
+
+### 文件与系统
+
+- [batchrename](https://github.com/JAKE1266/batchrename): 零依赖批量重命名 CLI:默认 dry-run、冲突跳过、依赖链安全、可撤销.
+- [dir-tidy](https://github.com/JAKE1266/dir-tidy): 规则驱动的目录整理器：专治乱成一锅粥的下载 / 桌面 / 微信接收目录.
+- [dirsinc](https://github.com/JAKE1266/dirsinc): 零依赖的目录增量同步命令行工具.
+- [duviz](https://github.com/JAKE1266/duviz): 零运行时依赖的磁盘占用可视化：du 的答案，树状占比 + 条形图 + Top 大文件.
+- [filedupe](https://github.com/JAKE1266/filedupe): 零依赖重复文件查找 CLI:大小→采样哈希→sha256,只读不删.
+- [filewatch](https://github.com/JAKE1266/filewatch): 零运行时依赖的目录变更监控：拍快照 → 事后对比，新增/修改/删除/重命名一目了然.
+- [hexview](https://github.com/JAKE1266/hexview): 零依赖的十六进制查看器：xxd 风格三列输出，文件或管道都行 (merged into a suite; historical reference).
+- [packpeek](https://github.com/JAKE1266/packpeek): 零依赖的压缩包检查与安全解压：zip / tar / tar.gz / tar.bz2 / tar.xz.
+
+### 效率与生活
+
+- [cashbook](https://github.com/JAKE1266/cashbook): 命令行里的记账本：记账、月度报表、分类图表、预算预警.
+- [pomo](https://github.com/JAKE1266/pomo): 零依赖的番茄钟：终端倒计时 + 会话记录 + 标签统计.
+- [quickjournal](https://github.com/JAKE1266/quickjournal): 零依赖速记日志 CLI:JSON Lines 并发安全追加、检索与统计.
+- [quicktodo](https://github.com/JAKE1266/quicktodo): 零依赖待办清单 CLI:优先级、完成撤销、并发安全 JSON 存储.
+- [stopwatch](https://github.com/JAKE1266/stopwatch): 零依赖的正计时秒表命令行工具:单行刷新、Ctrl+C 入账、标签统计.
+
+### 站点与门户
+
+- [portfolio-site](https://github.com/JAKE1266/portfolio-site): JAKE1266 项目集入口：GitHub Pages 落地页，按 12 个主题筛选/搜索 80+ 零依赖开源工具.
+
+### DSH 生态
+
+- [dsh-doubao-ui](https://github.com/JAKE1266/dsh-doubao-ui): 豆包风格皮肤 for DeepSeek Harness Web：纯 CSS 令牌覆盖、零依赖.
+- [dsh-enable-all](https://github.com/JAKE1266/dsh-enable-all): 一键启用 DSH 里所有已安装的第三方插件，并提供一键恢复基线.
+- [dsh-free-lm-router](https://github.com/JAKE1266/dsh-free-lm-router): 免费渠道聚合路由：把 OpenAI 兼容的免费 LLM 端点注册成 DSH 一等模型，多渠道优先级自动故障转移 + 用量.
+- [dsh-kimi-ui](https://github.com/JAKE1266/dsh-kimi-ui): Kimi 风格皮肤 for DeepSeek Harness Web：深蓝紫、玻璃面板、暗色优先，纯 CSS 令牌覆盖零.
+- [dsh-nailong-ui](https://github.com/JAKE1266/dsh-nailong-ui): 奶龙主题 for DeepSeek Harness Web：明黄蛋黄主色、奶白暖调表面、圆润几何与回弹动效.
+- [dsh-plugin-devkit](https://github.com/JAKE1266/dsh-plugin-devkit): DSH 插件脚手架与体检仪：一条命令生成带测试和 CI 的插件骨架，8 项静态检查拦住常见坑.
+- [dsh-qq-ui](https://github.com/JAKE1266/dsh-qq-ui): QQ 风格皮肤 for DeepSeek Harness Web：QQ 蓝主色、浅灰聊天底、蓝色气泡、大圆角柔和界面、明.
+- [dsh-voice-memory](https://github.com/JAKE1266/dsh-voice-memory): 声音记忆：用 sherpa-onnx 原生引擎做说话人分离与声纹识别，跨会话记住每个声音并标注每句话是谁说的.
+- [dsh-wechat-ui](https://github.com/JAKE1266/dsh-wechat-ui): 微信风格皮肤 for DeepSeek Harness：Windows/macOS 双平台变体、微信对话气泡布局、明暗主.
+
+### Git 与发布
+
+- [git-changelog](https://github.com/JAKE1266/git-changelog): 零依赖的 Conventional Commits 变更日志生成器:自动分组、破坏性变更提取、GitHub 链接、多格式 (merged into a suite; historical reference).
+- [gitignore-gen](https://github.com/JAKE1266/gitignore-gen): 零依赖的 .gitignore 模板生成器:内置 20+ 语言/平台模板,多模板拼接去重.
+- [mdtoc](https://github.com/JAKE1266/mdtoc): 零依赖的 Markdown 目录生成器：标题层级解析 + GitHub 风格锚点 slug.
+
+### Python 工具箱
+
+- [py-toolbox](https://github.com/JAKE1266/py-toolbox): Python 工具箱：一个仓库四种用法 —— Python 库 / 命令行 / 网页版 / 桌面 GUI.
+
+## Notes
+
+- Filtered views: https://jake1266.github.io/?topic=<topic>&q=<query>
+- Source of truth: GitHub API audit snapshot (2026-12-23); see https://jake1266.github.io/sitemap.xml.

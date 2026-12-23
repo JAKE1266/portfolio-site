@@ -31,6 +31,7 @@ node portfolio-site/tools/build-data.mjs
 node portfolio-site/tools/build-og.mjs      # 重新生成 assets/og-card.svg
 node portfolio-site/tools/build-og-png.mjs  # 光栅化为 assets/og-card.png(需本机 Edge/Chrome)
 node portfolio-site/tools/build-seo.mjs     # 生成 robots.txt / sitemap.xml
+node portfolio-site/tools/build-llms-txt.mjs # 生成 llms.txt(给 AI 搜索/助手的机器可读索引)
 ```
 
 ## 部署到 GitHub Pages

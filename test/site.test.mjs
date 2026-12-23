@@ -103,6 +103,16 @@ test('README explains deployment and regeneration', () => {
   assert.match(readme, /零依赖/);
 });
 
+test('llms.txt is generated and describes the full collection', () => {
+  const llms = read('llms.txt');
+  assert.match(llms, /^# JAKE1266 /);
+  assert.match(llms, /https:\/\/jake1266\.github\.io\/devbox\//);
+  assert.match(llms, /## Recommended entry points/);
+  assert.match(llms, /\[devkit\]/);
+  assert.match(llms, /\[pykit\]/);
+  assert.ok(llms.includes('?topic='));
+});
+
 test('SEO files exist and point to the root domain', () => {
   const html = read('index.html');
   assert.match(html, /<meta name="theme-color" content="#0d1117">/);
