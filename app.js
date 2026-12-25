@@ -13,7 +13,7 @@ function renderStats() {
     [stats.repos, '个仓库'],
     [stats.suites, '个套件'],
     [stats.tests, '项测试'],
-    [stats.ciOk + '/' + (stats.repos - 1), 'CI 通过'],
+    [stats.ciOk + '/' + (stats.ciRepoCount ?? stats.repos - 1), 'CI 通过'],
   ];
   $('stats').innerHTML = rows.map(([n, label]) =>
     `<div class="stat"><b>${n}</b><span>${label}</span></div>`).join('');

@@ -13,8 +13,8 @@ test('generated data exists and has live GitHub numbers', () => {
   assert.match(data, /export const flagships/);
   assert.match(data, /export const suites/);
   assert.match(data, /export const projects/);
-  // 86 repos from the live audit (84 tools + profile + tutorial)
-  assert.match(data, /"repos": 86/);
+  // 87 own repos (91 in the live audit minus profile, tutorial, 4 awesome-list forks).
+  assert.match(data, /"repos": 87/);
 });
 
 test('data has 4 flagships and 2 suites', () => {

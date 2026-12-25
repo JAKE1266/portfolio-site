@@ -16,7 +16,7 @@ const { stats, flagships, suites, projects } = await import(pathToFileURL(path.j
 const lines = [
   `# JAKE1266 — Zero-Dependency Open-Source Tool Collection`,
   '',
-  `> ${stats.repos} public repositories, ${stats.tests} unit tests across the two suites, ${stats.ciOk}/${stats.repos - 1} latest CI runs passing. All tools use only Node.js or Python standard libraries, are test-driven, have Chinese documentation and MIT license. Live searchable index: ${SITE}`,
+  `> ${stats.repos} public repositories, ${stats.tests} unit tests across the two suites, ${stats.ciOk}/${stats.ciRepoCount ?? stats.repos - 1} latest CI runs passing. All tools use only Node.js or Python standard libraries, are test-driven, have Chinese documentation and MIT license. Live searchable index: ${SITE}`,
   '',
   `## Recommended entry points`,
   '',

@@ -1,6 +1,6 @@
 # JAKE1266 — Zero-Dependency Open-Source Tool Collection
 
-> 86 public repositories, 1066 unit tests across the two suites, 85/85 latest CI runs passing. All tools use only Node.js or Python standard libraries, are test-driven, have Chinese documentation and MIT license. Live searchable index: https://jake1266.github.io/
+> 87 public repositories, 1066 unit tests across the two suites, 85/86 latest CI runs passing. All tools use only Node.js or Python standard libraries, are test-driven, have Chinese documentation and MIT license. Live searchable index: https://jake1266.github.io/
 
 ## Recommended entry points
 
@@ -99,6 +99,7 @@
 - [filedupe](https://github.com/JAKE1266/filedupe): 零依赖重复文件查找 CLI:大小→采样哈希→sha256,只读不删.
 - [filewatch](https://github.com/JAKE1266/filewatch): 零运行时依赖的目录变更监控：拍快照 → 事后对比，新增/修改/删除/重命名一目了然.
 - [hexview](https://github.com/JAKE1266/hexview): 零依赖的十六进制查看器：xxd 风格三列输出，文件或管道都行 (merged into a suite; historical reference).
+- [JAKE1266.github.io](https://github.com/JAKE1266/JAKE1266.github.io): JAKE1266 个人开源项目索引站 — 零依赖工具集在线目录（devkit / pykit / 全部工具）.
 - [packpeek](https://github.com/JAKE1266/packpeek): 零依赖的压缩包检查与安全解压：zip / tar / tar.gz / tar.bz2 / tar.xz.
 
 ### 效率与生活
@@ -138,4 +139,4 @@
 ## Notes
 
 - Filtered views: https://jake1266.github.io/?topic=<topic>&q=<query>
-- Source of truth: GitHub API audit snapshot (2026-12-23); see https://jake1266.github.io/sitemap.xml.
+- Source of truth: GitHub API audit snapshot (2026-12-25); see https://jake1266.github.io/sitemap.xml.

@@ -64,8 +64,15 @@ const SUITES = [
 ];
 
 // All remaining repos, grouped by rough topic from their description.
+// Forks of third-party Awesome lists are PRSubmission vehicles, not our own
+// tools — they should not appear as portfolio projects.
+const EXCLUDE_FORKS = new Set([
+  'Awesome-Tools', 'awesome-cli-apps-in-a-csv', 'awesome-dsh-plugin',
+  'awesome-indie-hacker-tools',
+]);
 const EXCLUDE = new Set([
   'JAKE1266', 'desktop-tutorial', 'devkit', 'pykit',
+  ...EXCLUDE_FORKS,
   ...FLAGSHIPS.map((x) => x.name),
 ]);
 // Hand-tuned topic for repos whose description is too generic for topicOf().
@@ -136,8 +143,9 @@ const projects = audit.rows
 // placeholder). The audit now covers every repo except that one, and the
 // current account has no such repo, so the honest number is the audit size.
 const stats = {
-  repos: audit.rows.length,
+  repos: audit.rows.length - EXCLUDE_FORKS.size,
   ciOk: audit.rows.filter((r) => r.ci === 'success').length,
+  ciRepoCount: audit.rows.filter((r) => r.ci !== 'no-run').length,
   flagships: FLAGSHIPS.length,
   suites: SUITES.length,
   tests: FLAGSHIPS.concat(SUITES).reduce((s, x) => s + x.tests, 0),

@@ -9,7 +9,7 @@
   <rect x="0" y="0" width="1200" height="6" fill="#58a6ff"/>
   <text x="64" y="92" font-size="46" font-weight="800" fill="#e6edf3">JAKE1266 · 零依赖开源工具集</text>
   <text x="64" y="128" font-size="21" fill="#8b949e">命令行工具与库 · 测试驱动 · 中文文档 · 跨平台 CI</text>
-  <text x="64" y="192" font-size="46" font-weight="800" fill="#58a6ff">86</text>
+  <text x="64" y="192" font-size="46" font-weight="800" fill="#58a6ff">87</text>
   <text x="184" y="192" font-size="19" fill="#8b949e">个仓库</text>
   <text x="314" y="192" font-size="46" font-weight="800" fill="#58a6ff">1066</text>
   <text x="434" y="192" font-size="19" fill="#8b949e">项测试</text>
@@ -30,5 +30,5 @@
   <text x="632" y="394" font-size="24" font-weight="700" fill="#e6edf3">pykit</text>
   <text x="632" y="420" font-size="17" fill="#8b949e">Python 工具箱 · 18 个子命令</text>
   <text x="64" y="586" font-size="20" fill="#8b949e">jake1266.github.io</text>
-  <text x="1136" y="586" font-size="20" text-anchor="end" fill="#3fb950">2026-12-23</text>
+  <text x="1136" y="586" font-size="20" text-anchor="end" fill="#3fb950">2026-12-25</text>
 </svg>
